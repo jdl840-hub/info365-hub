@@ -362,6 +362,137 @@ a { color: inherit; }
 }
 
 /* ---------------------------------------------------------------------
+   3-b. 크티(CTEE) 스토어 — 듀얼 링크 · 플레이스 바로가기 · 3·4호 카드
+   --------------------------------------------------------------------- */
+.feature-group { display: flex; flex-direction: column; gap: 5px; }
+
+.dual-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 8px 6px 9px;
+  border-radius: 13px;
+  border: 1px solid #FFD2B3;
+  background: #FFF6EF;
+  color: #8A3300;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.12s ease;
+}
+.dual-link:active { transform: scale(0.988); }
+.dual-link__badge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 7px;
+  background: #FF6200;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+.dual-link__text { flex: 1; min-width: 0; }
+.dual-link__text strong { font-weight: 800; color: #D64500; }
+.dual-link__go {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  height: 26px;
+  padding: 0 6px 0 8px;
+  border-radius: 8px;
+  background: #FF6200;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.dual-link__go svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pill--ctee { background: #FFE9DB; color: #C2410C; }
+.feature__cta--ctee { background: #FFE9DB; color: #C2410C; }
+
+.ctee-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 6px;
+  padding: 12px 12px 12px 13px;
+  border-radius: 16px;
+  border: 1.5px solid #FFC59E;
+  background: linear-gradient(135deg, #FFF8F2 0%, #FFEFE2 100%);
+}
+.ctee-head__label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+}
+.ctee-head__sub {
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #9A5A2C;
+  letter-spacing: -0.02em;
+  word-break: keep-all;
+}
+.ctee-place {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 38px;
+  padding: 0 8px 0 6px;
+  border-radius: 12px;
+  background: #FF6200;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 4px 10px rgba(255, 98, 0, 0.26);
+  transition: transform 0.12s ease;
+}
+.ctee-place:active { transform: scale(0.97); }
+.ctee-place img {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: #fff;
+}
+.ctee-place svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------------------------------------------------------------------
    4. 핵심 섹션 2 — 추천 살림템 필터 + 상품 카드
    --------------------------------------------------------------------- */
 .section--items { padding-bottom: 10px; }
@@ -680,6 +811,10 @@ a { color: inherit; }
   .feature__thumb { flex-basis: 84px; width: 84px; height: 84px; }
   .item-card__media { flex-basis: 92px; width: 92px; height: 92px; }
   .quicknav__chip { font-size: 12.5px; }
+  .dual-link { font-size: 12px; }
+  .ctee-head { padding: 10px 10px 10px 11px; }
+  .ctee-place { padding: 0 7px 0 8px; font-size: 11.5px; }
+  .ctee-place img { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
